@@ -1,11 +1,15 @@
 {
-  "status": "ok",
+  "status": "partial_initial",
   "year": "115",
   "semester": "1",
-  "updatedAtUtc": "2026-11-29T07:43:34+00:00",
+  "updatedAtUtc": "2026-11-29T20:42:27+00:00",
   "courseCount": 1257,
   "departmentCount": 48,
-  "failedDepartments": {},
-  "missingDepartments": [],
+  "failedDepartments": {
+    "CDA": "CDA 抓取失敗：HTTP Error 500: Internal Server Error"
+  },
+  "missingDepartments": [
+    "CDA"
+  ],
   "source": "https://nuk-course-proxy.114961062.workers.dev"
 }
