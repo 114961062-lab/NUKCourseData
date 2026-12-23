@@ -2,15 +2,14 @@
   "status": "partial_initial",
   "year": "115",
   "semester": "1",
-  "updatedAtUtc": "2026-12-23T06:17:23+00:00",
+  "updatedAtUtc": "2026-12-23T14:04:30+00:00",
   "courseCount": 1257,
   "departmentCount": 48,
   "failedDepartments": {
-    "IMA": "IMA 抓取失敗：HTTP Error 500: Internal Server Error",
-    "AP": "AP 抓取失敗：HTTP Error 500: Internal Server Error"
+    "BT": "BT 抓取失敗：HTTP Error 500: Internal Server Error"
   },
   "missingDepartments": [
-    "IMA"
+    "BT"
   ],
   "source": "https://nuk-course-proxy.114961062.workers.dev"
 }
